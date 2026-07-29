@@ -50,7 +50,7 @@ const Context = (props) => {
       toast.dismiss(loadingToast);
       toast.success("File uploaded!", toastOpts);
       return data.secure_url;
-    } catch (error) {
+    } catch {
       toast.dismiss(loadingToast);
       toast.error("Error uploading file", toastOpts);
     }
@@ -89,7 +89,7 @@ else { setAuthUserData(null) }
       toast.dismiss(loadingToast);
       toast.success("Logout Successful", toastOpts);
       window.location.href = "/"; // Context lives outside the router so useNavigate can't be used here
-    } catch (error) {
+    } catch {
       toast.dismiss(loadingToast);
       toast.error("Logout failed. Try again.", toastOpts);
     }

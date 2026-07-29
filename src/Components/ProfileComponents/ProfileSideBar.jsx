@@ -86,7 +86,7 @@ const MobileNav = () => (
    DESKTOP: vertical sidebar (unchanged)
 ───────────────────────────────────────── */
 const DesktopSidebar = () => {
-  const [hovered, setHovered] = useState(null)
+  const [_hovered, setHovered] = useState(null)
 
   return (
     <>

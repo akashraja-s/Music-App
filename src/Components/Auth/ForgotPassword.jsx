@@ -1,14 +1,13 @@
 import { sendPasswordResetEmail } from 'firebase/auth';
 import React, { useState } from 'react';
 import { __AUTH } from '../../Backend/Firebase';
-import { NavLink, useNavigate } from 'react-router-dom';
+import { NavLink } from 'react-router-dom';
 import toast from 'react-hot-toast';
 
 const ForgotPassword = () => {
   const [email, setEmail] = useState('');
   const [loading, setLoading] = useState(false);
   const [sent, setSent] = useState(false);
-  const navigate = useNavigate();
 
   const handleSubmit = async (event) => {
     event.preventDefault();

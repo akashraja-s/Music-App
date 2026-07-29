@@ -2,9 +2,9 @@ import React, { useContext, useEffect } from 'react'
 import { Outlet, useLocation } from 'react-router-dom'
 import { Toaster } from 'react-hot-toast'
 import NavBarContainer from './Components/NavBarComponents/NavBarContainer'
-import ScrollBackground from './Components/Utilities/Scrollbackground'
 import CustomAudioPlayer from './Components/Utilities/CustomAudioPlayer'
 import { addAlbumContext } from './Components/SongContext'
+import ScrollBackground from './Components/Utilities/ScrollBackground'
 
 const injectStyles = () => {
   if (document.getElementById('entrance-styles')) return

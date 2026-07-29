@@ -295,7 +295,7 @@ const Menu = ({ onNavigate }) => {
 
   useEffect(() => {
     if (onNavigate) onNavigate();
-  }, [location.pathname]);
+  }, [location.pathname, onNavigate]);
 
   const logout = () => {
     handleLogOut();
